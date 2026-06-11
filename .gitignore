@@ -1,0 +1,22 @@
+# OS files
+Thumbs.db
+.DS_Store
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Local repo backup folder (if any)
+edu.git/
